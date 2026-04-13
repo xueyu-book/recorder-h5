@@ -1,0 +1,23 @@
+.ym-popup {
+  overflow-y: visible;
+}
+
+.ym-popup-bottom {
+  &:not(.popup-slide-bottom-enter)&:not(.popup-slide-bottom-leave-active) {
+    transform: translate3d(0, 0, 0);
+  }
+  &.popup-slide-bottom-enter,
+  &.popup-slide-bottom-leave-active {
+    transform: translate3d(0, 100%, 0);
+  }
+}
+
+.ym-popup-right {
+  &:not(.popup-slide-right-enter)&:not(.popup-slide-right-leave-active) {
+    transform: translate3d(0, 0, 0);
+  }
+  &.popup-slide-right-enter,
+  &.popup-slide-right-leave-active {
+    transform: translate3d(100%, 0, 0);
+  }
+}

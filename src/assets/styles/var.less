@@ -1,0 +1,264 @@
+// /* Path
+// -------------------------- */
+@assets-img: '~@/assets/img/';
+
+// /* Colors
+// -------------------------- */
+// Color name: http://chir.ag/projects/name-that-color/#24B1B2
+@color-white: #fff;
+@color-black: #000;
+
+@color-primary: #24b1b2;
+@color-primary-active: #2e9e9f;
+@color-primary-light: #e9f7f7;
+
+@color-highlight: #fa405e;
+@color-highlight-light: #feebee;
+
+@color-highlight-dark: #b83d4f;
+@color-highlight-dark-shadow: #b1162d;
+
+@color-warning: #fef3e7;
+
+@color-gray-light: #ccc;
+@color-gray-lighter: #eee;
+
+@color-black-light: #444;
+@color-black-dark: #222;
+
+@color-gold: #fefaf2;
+
+@color-disabled: @color-gray-light;
+
+@color-text-primary: #13b9bf;
+@color-text-base: #222;
+@color-text-light: #666;
+@color-text-lighter: #999;
+@color-text-disabled: #ccc;
+@color-text-highlight: @color-highlight;
+@color-text-gold-light: #d4bd60;
+@color-text-gold: #e1b87e;
+@color-text-warning: #fa8c15;
+@color-placeholder: @color-gray-lighter;
+
+@color-wechat: #1ec622;
+@color-alipay: #079ae2;
+
+@color-link: #394864;
+
+@color-gradient-primary-1: #00bfd0;
+@color-gradient-primary-2: #44ded8;
+
+@color-gradient-secondary-1: #4ad9d9;
+@color-gradient-secondary-2: #24b1b2;
+
+@color-gradient-highlight-1: #fa4764;
+@color-gradient-highlight-2: #ff6a80;
+
+@color-gradient-highlight-secondary-1: #ffa58a;
+@color-gradient-highlight-secondary-2: #fa4862;
+
+@color-tag-1: #13b9bf;
+@color-tag-2: #fa405e;
+@color-tag-3: #ff8f15;
+@color-tag-4: #4a90e2;
+
+// /* Gradient
+// -------------------------- */
+@gradient-primary: linear-gradient(
+    270deg,
+    @color-gradient-primary-1 0,
+    @color-gradient-primary-2 100%);
+
+@gradient-secondary: linear-gradient(
+    135deg,
+    @color-gradient-secondary-1 0,
+    @color-gradient-secondary-2 100%);
+
+@gradient-highlight: linear-gradient(
+    270deg,
+    @color-gradient-highlight-1 0,
+    @color-gradient-highlight-2 100%);
+
+@gradient-highlight-secondary: linear-gradient(
+    270deg,
+    @color-gradient-highlight-secondary-1 0,
+    @color-gradient-highlight-secondary-2 100%);
+@gradient-highlight-secondary-text-shadow: 0 2px 4px @color-gradient-highlight-secondary-2;
+
+@gradient-black: linear-gradient(
+    270deg,
+    @color-black-light 0,
+    @color-black-dark 100%);
+
+// /* Background
+// -------------------------- */
+@background-color-base: #f4f4f4;
+
+// /* Border
+// -------------------------- */
+@border-width-base: 1px;
+@border-style-base: solid;
+@border-color-gold: @color-text-gold;
+@border-color-dark: @color-gray-light;
+@border-color-base: @color-gray-lighter;
+@border-color-primary: @color-primary;
+@border-dark: @border-width-base @border-style-base @border-color-dark;
+@border-base: @border-width-base @border-style-base @border-color-base;
+
+@border-radius-base: 4px;
+@border-radius-normal: 8px;
+@border-radius-medium: 20px;
+@border-radius-large: 30px;
+@border-radius-extra-large: 40px;
+@border-radius-round: 50%;
+
+// /* Font
+// -------------------------- */
+@font-size-extra-extra-small: 20px;
+@font-size-extra-small: 22px;
+@font-size-small: 24px;
+@font-size-base: 28px;
+@font-size-medium: 32px;
+@font-size-large: 36px;
+@font-size-extra-large: 40px;
+@font-size-extra-extra-large: 44px;
+@font-size-largest: 50px;
+
+@font-weight-light: 300;
+@font-weight-primary: 400;
+@font-weight-strong: 500;
+@font-weight-bold: bold;
+@font-weight-heavy: 800;
+
+// /* Size
+// -------------------------- */
+@size-extra-small: 10px;
+@size-small: 20px;
+@size-base: 30px;
+@size-medium: 40px;
+@size-extra-medium: 50px;
+@size-large: 60px;
+@size-extra-large: 70px;
+
+@size-ignore-max-width: 414PX; // ignored by postcss-pxtorem
+
+@size-in-app-max-width: 100%;
+
+// /* Price
+// -------------------------- */
+@price-color-primary: @color-text-primary;
+@price-color-highlight: @color-text-highlight;
+@price-color-delete: @color-text-lighter;
+@price-label-width: 100px;
+@price-del-pad-size: 0;
+
+// /* Button
+// -------------------------- */
+@button-background-disable: @color-disabled;
+@button-color-disable: @color-white;
+
+@button-primary: @color-primary;
+@button-primary-text: @color-text-primary;
+@button-primary-active: darken(@button-primary, 10%);
+@button-primary-disable: lighten(@button-primary, 10%);
+
+// /* Tabbar
+// -------------------------- */
+@tabbar-height: 72px;
+@tabbar-join-height: 100px;
+@tabbar-comment-height: 120px;
+@tabbar-icon-height: 100px;
+
+@tabbar-background-primary: @color-primary;
+@tabbar-background-secondary: @color-primary-light;
+
+@tabbar-color-base: @color-text-light;
+@tabbar-color-primary: @color-white;
+@tabbar-color-secondary: @color-text-primary;
+
+@tabbar-background-disabled: @color-disabled;
+@tabbar-color-disabled: @color-text-lighter;
+
+@tabbar-box-shadow: 0px -2px 4px 0px @color-gray-lighter;
+
+// /* Bottom Bar
+// -------------------------- */
+@bottom-bar-height: 100px;
+
+// /* BoxShadow
+// -------------------------- */
+@banner-shadow-bottom: 14px;
+@card-box-shadow: 0 10px 20px 0 rgba(51, 51, 51, 0.08);
+
+// /* Form
+// -------------------------- */
+@form-page-padding: @size-medium * 2;
+
+// /* Header
+// -------------------------- */
+@header-height: 80px;
+
+// /* Avatar
+// -------------------------- */
+@avatar-size-extra-small: 50px;
+@avatar-size-small: 70px;
+@avatar-size-base: 80px;
+@avatar-size-medium: 100px;
+@avatar-size-large: 152px;
+
+@avatar-square-radius: @border-radius-base;
+@avatar-round-radius: @border-radius-round;
+
+// /* Popup
+// -------------------------- */
+@popup-border-radius: 16px;
+@popup-header-height: 100px;
+@popup-close-btn-size: 72px;
+@popup-close-icon-size: 36px;
+
+@confirm-popup-position: 0;
+@benefit-popup-position: 0;
+
+// /* Loading
+// -------------------------- */
+@loading-size: 104px;
+@loading-item-size: 40px;
+@loading-space: 24px;
+@loading-animate-space: @loading-space / 2;
+
+@loading-color-1: #3cbda9;
+@loading-color-2: #e2534b;
+@loading-color-3: #f28f3a;
+@loading-color-4: #f5c922;
+
+// /* Badge
+// -------------------------- */
+@badge-size: 30px;
+@badge-background-color: @color-highlight;
+
+// /* Cell
+// -------------------------- */
+@cell-normal-height: 108px;
+@cell-small-height: 86px;
+
+// /* Login/Register
+// -------------------------- */
+@login-button-width: 260px;
+
+// /* ZIndex
+// -------------------------- */
+@z-index-small: -1;
+@z-index-base: 0;
+@z-index-medium: 1;
+@z-index-large: 2;
+@z-index-extra-large: 10;
+@z-index-extra-extra-large: 20;
+@z-index-largest: 1000;
+
+// /* Float Btn
+// -------------------------- */
+@float-btn-width: 104px;
+@float-btn-height: 108px;
+@float-btn-right: @size-medium;
+@consult-float-btn-bottom: @float-btn-height + @size-medium + @size-medium;

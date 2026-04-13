@@ -1,0 +1,23 @@
+.multi-ellipsis(@line: 2) {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: @line;
+  -webkit-box-orient: vertical;
+}
+
+.plan-gradient-primary(@deg: 315deg) {
+  background: linear-gradient(
+      @deg,
+      @plan-gradient-secondary-color 0%,
+      @plan-gradient-primary-color 100%
+  );
+}
+
+.clearfix() {
+  &::after {
+    display: block;
+    content: "";
+    clear: both;
+  }
+}

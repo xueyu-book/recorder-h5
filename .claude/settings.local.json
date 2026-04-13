@@ -1,0 +1,41 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(du -sh /Users/yugeng/Documents/zuanqian-project/claude/multi-post-card/src/assets/*)",
+      "Bash(yarn add:*)",
+      "Bash(npm run:*)",
+      "Bash(nvm use:*)",
+      "Bash(find /Users/yugeng/Documents/zuanqian-project/claude/multi-post-card -name \".DS_Store\" -delete)",
+      "Bash(npm -v)",
+      "Bash(yarn install:*)",
+      "Bash(npm view:*)",
+      "Bash(nvm ls:*)",
+      "Bash(du -sh /Users/yugeng/Documents/zuanqian-project/claude/multi-post-card/dist/*)",
+      "Bash(yarn lint:*)",
+      "Bash(curl -s \"https://maas-log-prod.cn-wlcb.ufileos.com/anthropic/7522d6ef-c956-4fe2-a387-fbad34a3dbf9/562d8436bd1c09d68e8645108b47402e.png?UCloudPublicKey=TOKEN_e15ba47a-d098-4fbd-9afc-a0dcf0e4e621&Expires=1775180736&Signature=vo8uv2Mh+H4Rl2ZvEGojg/jxaco=\" -o /tmp/error.png)",
+      "Read(//tmp/**)",
+      "Bash(npx eslint:*)",
+      "Bash(npm install:*)",
+      "Bash(node -c src/services/home/index.js)",
+      "Bash(grep -E \"eslint|\\\\.js$|\\\\.json$\")",
+      "Bash(npx serve:*)",
+      "Bash(node -e ':*)",
+      "Bash(npx http-server:*)",
+      "Bash(grep -oE '\"img/[^\"]+\\\\.\\(png|gif\\)\"' dist/js/app.*.js)",
+      "Bash(rm -rf dist)",
+      "Bash(vue-cli-service build:*)",
+      "Bash(npx vue-cli-service:*)",
+      "Bash(xxd)",
+      "Bash(kill 12048 16642)",
+      "Bash(pkill -f \"http-server\")",
+      "Read(//Users/yugeng/Documents/zuanqian-project/2026-4/h5- photo&recorder/mobile-template-vue2/**)",
+      "Bash(pkill -9 -f http-server)",
+      "Bash(grep -oE 'loadDecoAsBase64[^}]{0,500}' dist/index.html)",
+      "Bash(brew install:*)",
+      "Bash(openssl req:*)",
+      "Bash(ls -la *.pem)",
+      "Read(//Users/yugeng/Documents/zuanqian-project/2026-4/**)",
+      "Bash(recorder/mobile-template-vue2/src/services/)"
+    ]
+  }
+}

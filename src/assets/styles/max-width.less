@@ -1,0 +1,48 @@
+
+.ym-sticky-content,
+.ym-overlay {
+  width: 100%;
+}
+
+.ym-popup {
+  &--bottom {
+    left: 50%;
+    transform: translate3d(-50%, 0, 0);
+  }
+  &-slide-bottom-enter,
+  &-slide-bottom-leave-active {
+    transform: translate3d(-50%, 100%, 0);
+  }
+}
+
+.ym-header,
+.ym-sticky-content,
+.ym-popup,
+.ym-overlay {
+  max-width: inherit;
+}
+
+.ym-tabbar {
+  max-width: @size-ignore-max-width;
+}
+
+.ym-dialog {
+  max-width: @size-ignore-max-width * 0.84;
+}
+
+.ym-mw-component-fixed-max {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: @size-ignore-max-width;
+  left: 50%;
+  transform: translate3d(-50%, 0, 0);
+}
+
+.ym-overlay {
+  left: 50% !important;
+  transform: translate3d(-50%, 0, 0) !important;
+}
+
+.ym-in-app {
+  max-width: @size-in-app-max-width !important;
+}

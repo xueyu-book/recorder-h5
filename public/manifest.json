@@ -1,0 +1,11 @@
+{
+  "name": "留声明信片",
+  "short_name": "留声明信片",
+  "description": "留声明信片",
+  "lang": "zh-CN",
+  "icons": [],
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#667eea"
+}

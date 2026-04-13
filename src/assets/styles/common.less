@@ -1,0 +1,65 @@
+html {
+  height: 100vh;
+  height: 100%;
+}
+
+body {
+  height: 100vh;
+  height: 100%;
+  background-color: @background-color-base;
+  font-family: "Helvetica Neue", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "微软雅黑", miui;
+  -webkit-overflow-scrolling: touch;
+  line-height: 1.4;
+  hyphens: auto;
+  margin: 0 auto;
+}
+
+.link {
+  color: @color-link;
+}
+
+.empty {
+  color: @color-text-lighter;
+  font-size: @font-size-base;
+  padding: @size-medium 0;
+  text-align: center;
+}
+
+.clearfix {
+  .clearfix();
+}
+
+// /* swiper
+// --------------------------*/
+@swiper-pagination-bullet-size: 12px;
+.swiper-container-horizontal {
+  > .swiper-pagination-bullets {
+    .swiper-pagination-bullet {
+      margin: 0 @swiper-pagination-bullet-size / 2;
+    }
+  }
+}
+.swiper-pagination-bullet {
+  width: @swiper-pagination-bullet-size;
+  height: @swiper-pagination-bullet-size;
+  background: @color-text-light;
+  opacity: .5;
+}
+.swiper-pagination-bullet-active {
+  background: @color-text-primary;
+  opacity: 1;
+}
+
+// /*字符处理
+// --------------------------*/
+.ym-line-ellipsis {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.ym-two-line-ellipsis {
+  .multi-ellipsis;
+}
+
+
